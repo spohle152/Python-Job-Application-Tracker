@@ -1,5 +1,7 @@
 # Job Application Tracker
 
+![Job Application Tracker logo](assets/job-tracker-logo.png)
+
 A lightweight desktop app for organizing job applications, follow-ups, interviews, offers, denials, and job-specific notes. It runs locally with Python and [pywebview](https://pywebview.flowrl.com/), so your application data stays on your computer.
 
 ## Features

@@ -43,16 +43,48 @@ button {
 
 .header {
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: space-between;
     gap: 1.5rem;
     padding: 2rem 3rem 1rem;
     border-bottom: 2px solid var(--line);
 }
 
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.brand_mark {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: clamp(4.5rem, 7vw, 6.25rem);
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 22%;
+    background: linear-gradient(145deg, #ffffff, #d8f7ff);
+    box-shadow: 0 0 0 4px rgba(97, 216, 255, 0.13),
+                0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+.brand_mark img {
+    display: block;
+    width: 88%;
+    height: 88%;
+    object-fit: contain;
+}
+
+.brand_copy {
+    min-width: 0;
+}
+
 .header h1 {
     margin: 0;
-    font-size: clamp(2rem, 4vw, 3.7rem);
+    font-size: clamp(1.9rem, 3.5vw, 3.35rem);
     line-height: 1;
 }
 
@@ -352,6 +384,10 @@ label {
 
     .tabs {
         justify-content: flex-start;
+    }
+
+    .brand_mark {
+        width: 4.5rem;
     }
 
     .applications,

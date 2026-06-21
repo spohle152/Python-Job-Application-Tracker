@@ -19,6 +19,7 @@ except ImportError as exc:
 BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "data.json"
 MARKDOWN_DIR = BASE_DIR / "Job Application Markdowns"
+ASSETS_DIR = BASE_DIR / "assets"
 
 
 FIELDS = (
@@ -92,6 +93,14 @@ def _open_path(path: Path) -> None:
 def _safe_description_name(filename: str) -> str:
     stem = Path(filename or "").stem.strip()
     return re.sub(r"[^A-Za-z0-9_-]+", "-", stem).strip("-")
+
+
+def _application_icon() -> Path:
+    if sys.platform == "darwin":
+        return ASSETS_DIR / "job-tracker-logo.icns"
+    if sys.platform.startswith("win"):
+        return ASSETS_DIR / "job-tracker-logo.ico"
+    return ASSETS_DIR / "job-tracker-logo.png"
 
 
 class Api:
@@ -173,4 +182,4 @@ if __name__ == "__main__":
         height=860,
         min_size=(980, 680),
     )
-    webview.start(debug=False)
+    webview.start(debug=False, icon=str(_application_icon()))
