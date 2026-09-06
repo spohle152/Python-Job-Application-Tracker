@@ -20,7 +20,23 @@ A lightweight desktop app for organizing job applications, follow-ups, interview
 - Python 3.9 or newer
 - A supported system webview (included with current macOS and Windows installations; Linux may require GTK or Qt webview packages)
 
-## Installation
+## Quick Start (one-click runners)
+
+Each script creates a local virtual environment in `.venv/`, installs the
+dependency, and launches the app. Dependencies are only reinstalled when
+`requirements.txt` changes, so later runs start fast.
+
+| OS      | Script              | How to run                                                                 |
+| ------- | ------------------- | ------------------------------------------------------------------------- |
+| Windows | `run-windows.bat`   | Double-click it.                                                          |
+| macOS   | `run-macos.command` | Double-click it. First time, right-click > **Open** to bypass Gatekeeper. |
+| Linux   | `run-linux.sh`      | `./run-linux.sh` in a terminal, or double-click and choose **Run in Terminal**. |
+
+Python must already be installed. If it is missing, the script prints where to
+get it. Keep the terminal window open while using the app; close the app window
+to quit.
+
+## Installation (manual)
 
 1. Clone the repository and enter its directory:
 
